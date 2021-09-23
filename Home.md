@@ -22,15 +22,15 @@ Food seems to be a substantial unifier in this brutal world we live in so why no
 
 -Recipe Creation (Richard Cruz): The core functionality of the App which allows users to create and submit recipes to the community. 
 
--Search (): Allows users to search for recipes or other community members.
+-Search (TBD): Allows users to search for recipes or other community members.
 
 -Users (Drew Croteau): User creation and credential information sent to a database.
 
--Ratings (): Allows users to rate created recipes throughout the Cookmunity to promote and validate popular dishes or users. 
+-Ratings (TBD): Allows users to rate created recipes throughout the Cookmunity to promote and validate popular dishes or users. 
 
--Comments(): Allows users to comment on recipes, user profiles?, video uploads, etc . . . to create an avenue of feedback potential within the community.
+-Comments (TBD): Allows users to comment on recipes, user profiles?, video uploads, etc . . . to create an avenue of feedback potential within the community.
 
--Video Upload(Charles Chung): Offers a way for users to upload videos to elaborate or demonstrate on recipe specifics or techniques. 
+-Video Upload (Charles Chung): Offers a way for users to upload videos to elaborate or demonstrate on recipe specifics or techniques. 
 
 ## Progress
 ### Check-in 1
