@@ -38,7 +38,9 @@ Food seems to be a substantial unifier in this brutal world we live in so why no
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference. 
+1. Look for potential connection to YouTube API
+2. look for how to do REST APIs
+3. Functions according to DBs
 
 ---
 
