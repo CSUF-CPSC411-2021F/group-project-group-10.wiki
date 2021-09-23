@@ -48,10 +48,12 @@ Describe the changes made to your code since the last check-in. List any issues 
 ---
 
 #### ***Richard Cruz:***
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+Created the recipe creation branch for the github repository, added a single recipe class within my branch to start on the creating a recipe feature.
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+1. Implement most of the recipe class
+2. Implement a way to temporarily store recipe data and possible show on screen
+3. Have a working display and a correct layout to acquire user information for the recipe
 
 ---
 
