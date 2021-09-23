@@ -14,7 +14,7 @@ This application provides a concise means of finding, learning, and contributing
 The application will be able to run on the majority of Android products. That being said, however, additional platforms might be taken into consideration in the future.
 
 ## Background and motivation
-Food seems to be a substantial unifier in this brutal world we live in so why not try and encourage the spread of deliciousness with an application geared toward growing a community of different cultures and cuisines. 
+Food seems to be a substantial unifier in this brutal world we live in so why not try and encourage the spread of deliciousness with an application geared toward growing a community of different cultures and cuisines. We want to create an app where anyone interested in food, be it cooking, sharing their recipes, or learning about different types can come together and do so easily with the support of the Cookmunity behind them. User-driven feedback and recipe obtainability will be key functions in facilitating the success of this application.
 
 ## Features
 
