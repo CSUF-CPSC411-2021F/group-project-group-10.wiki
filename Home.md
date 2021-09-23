@@ -21,7 +21,8 @@ Provide a list of your application’s features and which team member is respons
 
 Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
 
--Grocery List (James Pham): Notes functionality intended to save desired ingredients, techniques, hardware specs, etc . . . For users to revisit at will. 
+-Grocery List (James Pham): Notes functionality intended to save desired ingredients, techniques, hardware specs, etc . . . For users to revisit at will.  
+
 -Recipe Creation ():
 -Search ():
 -Users (Drew Croteau):
