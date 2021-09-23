@@ -1,14 +1,14 @@
 # Cookmunity (Group 10 Project)
 
-Authors:
-1. Developer 1 name (developer1@csu.fullerton.edu)
-2. Developer 2 name (developer2@csu.fullerton.edu)
-3. Developer 3 name (developer3@csu.fullerton.edu)
-4. Developer 4 name (developer4@csu.fullerton.edu)
+Authors: 
+1. Charles Chung -
+2. Richard Cruz - rcruz99@csu.fullerton.edu
+3. James Pham -
+4. Drew Croteau - requin@csu.fullerton.edu
 
 ## Overview
 ### Summary
-Provide a 1-3 sentence description of the project here.
+This application provides a concise means of finding, learning, and contributing cooking recipes. Utilizing community driven creations or portals to other websites, users will have access to a plethora of knowledge that they themselves will self-regulate through popularity ratings.
 
 ### Platforms
 Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
