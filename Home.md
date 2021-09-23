@@ -3,7 +3,7 @@
 Authors: 
 1. Charles Chung - cc506@csu.fullerton.edu
 2. Richard Cruz - rcruz99@csu.fullerton.edu
-3. James Pham -
+3. James Pham - jpham25@csu.fullerton.edu
 4. Drew Croteau - requin@csu.fullerton.edu
 
 ## Overview
