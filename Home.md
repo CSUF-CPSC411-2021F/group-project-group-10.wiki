@@ -1,11 +1,48 @@
-# Welcome to the group-project-group-10 wiki!
+# Cookmunity (Group 10 Project)
 
-## Project Summary
+Authors:
+1. Developer 1 name (developer1@csu.fullerton.edu)
+2. Developer 2 name (developer2@csu.fullerton.edu)
+3. Developer 3 name (developer3@csu.fullerton.edu)
+4. Developer 4 name (developer4@csu.fullerton.edu)
 
-## Platforms
+## Overview
+### Summary
+Provide a 1-3 sentence description of the project here.
 
-## Background and Motivation
+### Platforms
+Describe the platform you intend your app to run on. By default, we expect it to run on an iOS device.
+
+## Background and motivation
+Discuss any background or motivation for the project. For example, what problem do you see and how does your application attempt to address it.
 
 ## Features
+Provide a list of your application’s features and which team member is responsible for that feature. You should have at least the same number of features as team members, but you can have more. I will not look for the implementation of other features so you can list them for future reference.
 
-## Progress for Check-in 1
+Describe the purpose of each feature to help the reader imagine how this feature will work. If available, provide mock screens and descriptions of related features.
+
+## Progress
+### Check-in 1
+#### Developer 1 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 2 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 3 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+#### Developer 4 name:
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+
+#### Todo list:
+1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
