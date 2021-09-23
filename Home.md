@@ -34,7 +34,7 @@ Food seems to be a substantial unifier in this brutal world we live in so why no
 
 ## Progress
 ### Check-in 1
-#### Charles Chung:
+## #### Charles Chung:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
 
 #### Todo list:
@@ -48,11 +48,15 @@ Describe the changes made to your code since the last check-in. List any issues 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
+---
+
 #### James Pham:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
+
+---
 
 #### Drew Croteau:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
