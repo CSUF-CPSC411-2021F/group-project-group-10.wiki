@@ -34,6 +34,9 @@ Food seems to be a substantial unifier in this brutal world we live in so why no
 
 ## Progress
 ### Check-in 1
+
+---
+
 #### ***Charles Chung:***
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
 
@@ -60,8 +63,10 @@ Describe the changes made to your code since the last check-in. List any issues 
 
 ---
 
-#### <span style="color:blue">***Drew Croteau:***</span>
+```diff
+#### +***Drew Croteau:***
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+```
 
 #### Todo list:
 1. Think of new functionality potential.
