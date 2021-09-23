@@ -23,35 +23,39 @@ Describe the purpose of each feature to help the reader imagine how this feature
 
 -Grocery List (James Pham): Notes functionality intended to save desired ingredients, techniques, hardware specs, etc . . . For users to revisit at will.  
 
--Recipe Creation ():
--Search ():
--Users (Drew Croteau):
--Ratings ():
--Comments(): 
--Video Upload():
+-Recipe Creation (Richard Cruz): The core functionality of the App which allows users to create and submit recipes to the community. 
 
+-Search (): Allows users to search for recipes or other community members.
+
+-Users (Drew Croteau): User creation and credential information sent to a database.
+
+-Ratings (): Allows users to rate created recipes throughout the Cookmunity to promote and validate popular dishes or users. 
+
+-Comments(): Allows users to comment on recipes, user profiles?, video uploads, etc . . . to create an avenue of feedback potential within the community.
+
+-Video Upload(Charles Chung): Offers a way for users to upload videos to elaborate or demonstrate on recipe specifics or techniques. 
 
 ## Progress
 ### Check-in 1
-#### Developer 1 name:
+#### Charles Chung:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 2 name:
+#### Richard Cruz:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 3 name:
+#### James Pham:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
 
 #### Todo list:
 1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
 
-#### Developer 4 name:
+#### Drew Croteau:
 Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
 
 #### Todo list:
