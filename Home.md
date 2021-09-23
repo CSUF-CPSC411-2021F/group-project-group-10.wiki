@@ -58,11 +58,12 @@ Created the recipe creation branch for the github repository, added a single rec
 ---
 
 #### ***James Pham:***
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change. 
+Created a skeleton class for GroceryList
 
 #### Todo list:
-1. Describe what you plan to accomplish by the next code checkin. You can check the milestone list for reference.
-
+1. Develop a UI for users to have easy access to the app's grocery list functionality.
+2. Create classes that allows modification for users.
+3. Have a way to child the recipe classes for users to use during the grocery list option.
 ---
 
 #### ***Drew Croteau:***
