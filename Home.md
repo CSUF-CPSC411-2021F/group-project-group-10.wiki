@@ -26,9 +26,9 @@ Food seems to be a substantial unifier in this brutal world we live in so why no
 
 -Users (Drew Croteau): User creation and credential information sent to a database.
 
--Ratings (TBD): Allows users to rate created recipes throughout the Cookmunity to promote and validate popular dishes or users. 
+-Ratings (Charles Chung): Allows users to rate created recipes throughout the Cookmunity to promote and validate popular dishes or users. 
 
--Comments (TBD): Allows users to comment on recipes, user profiles?, video uploads, etc . . . to create an avenue of feedback potential within the community.
+-Comments (Charles Chung): Allows users to comment on recipes, user profiles?, video uploads, etc . . . to create an avenue of feedback potential within the community.
 
 -Video Upload (Charles Chung): Offers a way for users to upload videos to elaborate or demonstrate on recipe specifics or techniques. 
 
