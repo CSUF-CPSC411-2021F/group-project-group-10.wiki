@@ -73,3 +73,47 @@ Created a skeleton class for UserActivity and tested committing and pushing to m
 1. Think of new functionality potential.
 2. Create the foundation of user creation and data storage.
 3. PRACTICE KOTLIN.
+
+---
+
+### Check-in 2
+
+---
+
+#### ***Charles Chung:***
+Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+
+#### Todo list:
+1. Look for potential connection to YouTube Data API
+2. look for how to do REST APIs
+3. Maybe connection to MonogoDB if needed 
+
+---
+
+#### ***Richard Cruz:***
+Created the recipe creation branch for the github repository, added a single recipe class within my branch to start on the creating a recipe feature.
+
+#### Todo list:
+1. Implement most of the recipe class
+2. Implement a way to temporarily store recipe data and possible show on screen
+3. Have a working display and a correct layout to acquire user information for the recipe
+
+---
+
+#### ***James Pham:***
+Created a skeleton class for GroceryList
+
+#### Todo list:
+1. Develop a UI for users to have easy access to the app's grocery list functionality.
+2. Create classes that allows modification for users.
+3. Have a way to child the recipe classes for users to use during the grocery list option.
+---
+
+#### ***Drew Croteau:***
+Created a Firebase DB and connected it to the application. Setup navigation potential via fragments and created a basic login screen. Fiddled with theme aesthetics for .xml's. 
+
+#### Todo list:
+1. Confirm that the application can store and retrieve data to the Firebase DB.
+2. Implement button functionality for login and register.
+3. Set up a register fragment for users to create an account.
+4. PRACTICE KOTLIN . . . (And Android Studio XD).
