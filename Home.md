@@ -81,12 +81,12 @@ Created a skeleton class for UserActivity and tested committing and pushing to m
 ---
 
 #### ***Charles Chung:***
-Describe the changes made to your code since the last check-in. List any issues you encountered while you were building your application and solutions if you already solved them. Document any design changes or modifications in the features of your project and provide the reasons behind the change.
+Set up ReviewManager object
 
 #### Todo list:
-1. Look for potential connection to YouTube Data API
-2. look for how to do REST APIs
-3. Maybe connection to MonogoDB if needed 
+1. Look to try to complete the Review feature
+2. Try to look into comments feature
+3. See if any API integrations are needed
 
 ---
 
