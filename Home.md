@@ -101,12 +101,13 @@ Created the recipe creation branch for the github repository, added a single rec
 ---
 
 #### ***James Pham:***
-Created a skeleton class for GroceryList
+Created a skeleton class for GroceryList and added functions for the class.
 
 #### Todo list:
 1. Develop a UI for users to have easy access to the app's grocery list functionality.
-2. Create classes that allows modification for users.
-3. Have a way to child the recipe classes for users to use during the grocery list option.
+2. Have a way to child the recipe classes for users to use during the grocery list option.
+3. Work on the functions to add, delete and load in recipe ingredients into their grocery list.
+
 ---
 
 #### ***Drew Croteau:***
