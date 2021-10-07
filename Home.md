@@ -93,7 +93,7 @@ Set up ReviewManager object
 #### ***Richard Cruz:***
 Updated recipe creation branch, implemented a basic recycler view along with its list adapter to show the list of recipe items. Also implemented databinding to help gather information to be shown in the recycler view.
 
-#####Screenshot of basic user interaction
+##### Screenshot of basic user interaction
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/basicRecipeCreation.PNG]]
 
 #### Todo list:
