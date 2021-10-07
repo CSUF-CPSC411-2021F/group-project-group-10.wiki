@@ -121,7 +121,10 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 3. Set up a register fragment for users to create an account.
 4. PRACTICE KOTLIN . . . (And Android Studio XD).
 
+---
+
 ## Snips and Screenshots of Progress
+
 ---
 
 Basic login fragment: 
