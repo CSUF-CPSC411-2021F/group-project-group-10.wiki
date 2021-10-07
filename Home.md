@@ -91,12 +91,14 @@ Set up ReviewManager object
 ---
 
 #### ***Richard Cruz:***
-Created the recipe creation branch for the github repository, added a single recipe class within my branch to start on the creating a recipe feature.
+Updated recipe creation branch, implemented a basic recycler view along with its list adapter to show the list of recipe items. Also implemented databinding to help gather information to be shown in the recycler view.
+
+#####Screenshot of basic user interaction
 
 #### Todo list:
-1. Implement most of the recipe class
-2. Implement a way to temporarily store recipe data and possible show on screen
-3. Have a working display and a correct layout to acquire user information for the recipe
+1. Update Button press to add more information from the recipe, rather than just the name
+2. Implement a way to interact with the recycler view items, possible update and delete selected items
+3. update display format for recycler view and add recipe button
 
 ---
 
