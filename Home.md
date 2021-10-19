@@ -125,7 +125,7 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 
 ---
 
-Basic login fragment and grocery list interaction.  
+Basic login fragment and recipe creation interaction.  
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/login.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/basicRecipeCreation.PNG]]
 
