@@ -128,3 +128,50 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 Basic login fragment and grocery list interaction.  
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/login.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/basicRecipeCreation.PNG]]
+
+### Check-in 3
+
+---
+
+#### ***Charles Chung:***
+
+#### Todo list:
+1.  
+2.  
+3.  
+
+---
+
+#### ***Richard Cruz:***
+
+#### Todo list:
+1.  
+2.  
+3.  
+
+---
+
+#### ***James Pham:***
+
+#### Todo list:
+1.  
+2.  
+3.  
+
+---
+
+#### ***Drew Croteau:***
+
+#### Todo list:
+1.  
+2.  
+3.  
+
+---
+
+## Snips and Screenshots of Progress for Check-in 3
+
+---
+
+Opening -> Login fragment transition:  
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/Opening_demo.mp4]]
