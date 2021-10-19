@@ -129,6 +129,8 @@ Basic login fragment and grocery list interaction.
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/login.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/basicRecipeCreation.PNG]]
 
+---
+
 ### Check-in 3
 
 ---
@@ -174,4 +176,4 @@ Basic login fragment and grocery list interaction.
 ---
 
 Opening -> Login fragment transition:  
-[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/Opening_demo.mp4]]
+[![https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/Opening_demo.mp4]]
