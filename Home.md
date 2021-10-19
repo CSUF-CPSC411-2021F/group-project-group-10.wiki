@@ -125,6 +125,6 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 
 ---
 
-Basic login fragment:
+Basic login fragment:  
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/login.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/basicRecipeCreation.PNG]]
