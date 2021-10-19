@@ -176,3 +176,4 @@ Basic login fragment and recipe creation interaction.
 ---
 
 Opening -> Login fragment transition:  
+https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
