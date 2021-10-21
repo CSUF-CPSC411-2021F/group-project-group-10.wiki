@@ -121,7 +121,7 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 
 ---
 
-## Snips and Screenshots of Progress for Check-in 2
+## Snips Screenshots, and video links for Check-in 2
 
 ---
 
@@ -173,7 +173,7 @@ Confirmed Firebase connectivity through user logins (to already authorized users
 
 ---
 
-## Snips and Screenshots of Progress for Check-in 3
+## Snips Screenshots, and video links of Progress for Check-in 3
 
 ---
 
