@@ -136,11 +136,12 @@ Basic login fragment and recipe creation interaction.
 ---
 
 #### ***Charles Chung:***
+Finalized Layout for add review layout.
 
 #### Todo list:
-1.  
-2.  
-3.  
+1. Hopefully make it functional by next check-in
+2. Saving the reviews and comments on Firebase 
+3. Start developing View reviews for each recipe  
 
 ---
 
