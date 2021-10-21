@@ -154,7 +154,7 @@ Basic login fragment and recipe creation interaction.
 ---
 
 #### ***James Pham:***
-
+Fixed Errors with RecyclerView and the add button. Changed design to look better. Added a longclicklistener to remove items from grocerylist.
 #### Todo list:
 1.  Be able to add recipe items to the list.
 2.  Save single list in another fragment called Grocery Lists.
