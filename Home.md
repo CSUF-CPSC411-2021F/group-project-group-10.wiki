@@ -136,7 +136,7 @@ Basic login fragment and recipe creation interaction.
 ---
 
 #### ***Charles Chung:***
-Finalized Layout for add review layout.
+Finalized Layout for add review layout. This include a comment field and rating out of 5 stars.
 
 #### Todo list:
 1. Hopefully make it functional by next check-in
