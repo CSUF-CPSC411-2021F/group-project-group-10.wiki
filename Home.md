@@ -156,9 +156,9 @@ Basic login fragment and recipe creation interaction.
 #### ***James Pham:***
 
 #### Todo list:
-1.  
-2.  
-3.  
+1.  Be able to add recipe items to the list.
+2.  Save single list in another fragment called Grocery Lists.
+3.  Navigate GroceryList to the main UI.
 
 ---
 
