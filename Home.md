@@ -146,7 +146,7 @@ Finalized Layout for add review layout. This include a comment field and rating 
 ---
 
 #### ***Richard Cruz:***
-Changed my recycler review to accept a list of Recipe objects, each recipe item will have its name, ingredients and step for its information. Working on switching to a new activity screen based on the item clicked on in the recycler view, where it would show the selected recipe information.
+Changed my recycler review to accept a list of Recipe objects rather that accepting a list of strings, Each recipe item will have its name, ingredients and step for its information. Working on switching to a new activity screen based on the item clicked on in the recycler view, where it would show the selected recipe information.
 #### Todo list:
 1.  Finalize switching to a new activity screen based on item click
 2.  Implement a delete/ edit for the items in the recipe recycler view
