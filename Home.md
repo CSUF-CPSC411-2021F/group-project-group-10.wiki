@@ -163,11 +163,13 @@ Fixed Errors with RecyclerView and the add button. Changed design to look better
 ---
 
 #### ***Drew Croteau:***
+Confirmed Firebase connectivity through user logins (to already authorized users in the database). Developed 3 fragments: Opening (Done, subject to revision), Register (skeleton), and Menu (skeleton). Implemented full navigation between these fragments. Added a back button on all fragments for backward navigation (as seen in labex03).
 
 #### Todo list:
-1.  
-2.  
-3.  
+1. Develop the register skeleton class to allow users to make an account on the app and for those credentials to be stored in Firebase.
+2. Implement an observer class to keep track of whether or not a user is logged in.
+3. Beef up the cosmetics and polish the existing code (if applicable).
+4. Start developing the menu class.
 
 ---
 
@@ -175,5 +177,5 @@ Fixed Errors with RecyclerView and the add button. Changed design to look better
 
 ---
 
-Opening -> Login fragment transition:  
+Full login navigation to menu and register fragments:  
 https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
