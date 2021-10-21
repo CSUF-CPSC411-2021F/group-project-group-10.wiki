@@ -175,7 +175,7 @@ Confirmed Firebase connectivity through user logins (to already authorized users
 ---
 
 ## Snips Screenshots, and video links of Progress for Check-in 3
-
+![GroceryListExample](Progress_Screenshots/GroceryListExample.png)
 ---
 
 Full login navigation to menu and register fragments:  
