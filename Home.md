@@ -198,12 +198,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***Richard Cruz:***
-
+Added onClickListener to the recycler view adapter. This allows the recycler view items to be interactable, the app will open a new activity screen that passes and displays the recipe data of the clicked item in the recycler view. Started on creating a database for recipe creation that will be used to store the recipe data.
 
 #### Todo list:
-1.  
-2.
-3. 
+1. Dynamically store data into the recycler view using the database 
+2. Implement Live data using the recipe creation database
+3. Allow existing recycler view items to be editable
 
 ---
 
