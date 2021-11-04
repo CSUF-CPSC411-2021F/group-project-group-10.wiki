@@ -121,7 +121,7 @@ Created a Firebase DB and connected it to the application. Setup navigation pote
 
 ---
 
-## Snips Screenshots, and video links for Check-in 2
+## Snips, Screenshots, and video links for Check-in 2
 
 ---
 
@@ -174,7 +174,7 @@ Confirmed Firebase connectivity through user logins (to already authorized users
 
 ---
 
-## Snips Screenshots, and video links of Progress for Check-in 3
+## Snips, Screenshots, and video links of Progress for Check-in 3
 ![GroceryListExample](https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/GroceryListExample.png)
 ---
 
@@ -227,6 +227,6 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 
 ---
 
-## Snips Screenshots, and video links of Progress for Check-in 4
+## Snips, Screenshots, and video links of Progress for Check-in 4
 
 --- 
