@@ -234,6 +234,7 @@ Navigation from Ingredients list to Grocery List and added remove buttons
 ![](https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/GroceryListUI.jpg)
 ![](https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/IngredientsList.jpg)
 
+
 Registration demo: 
 https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
 
