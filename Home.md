@@ -229,4 +229,7 @@ Implemented register view and functionality. Attempted to allow users to pick a 
 
 ## Snips, Screenshots, and video links of Progress for Check-in 4
 
+Registration demo: 
+https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
+
 --- 
