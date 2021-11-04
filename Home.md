@@ -208,12 +208,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***James Pham:***
-
+Added a Grocery List Menu for making multiple grocery lists with RecyclerView and DataBinding. Implemented a remove ImageButton for both ingredient lists and grocery lists. Worked on navigating from an ingredient list to a grocery list.
 
 #### Todo list:
-1.  
-2.
-3.
+1. Figure out how to navigate an item made from Recycler View into the Ingredient Fragment.
+2. Fix numbering when removing lists.
+3. Navigate teammates recipe class into grocery list 
 
 ---
 
