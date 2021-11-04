@@ -227,6 +227,6 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 
 ---
 
-## Snips Screenshots, and video links of Progress for Check-in 3
+## Snips Screenshots, and video links of Progress for Check-in 4
 
 --- 
