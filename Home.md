@@ -218,10 +218,10 @@ Added a Grocery List Menu for making multiple grocery lists with RecyclerView an
 ---
 
 #### ***Drew Croteau:***
-Implemented register view and functionality. Attempted to allow users to pick a display name at registration but was unsuccessful . . . UserProfileChangeRequest seems to be the issue?
+Implemented register view and functionality. Created a set display name fragment for users to choose a moniker after registration. New navigation: Opening -> Login -> Register -> SetDisplayName -> Login -> Menu.
 
 #### Todo list:
-1. Resolve display name issue.
+1. Rework fragment.xml files for rotation cases and destroyed user input if not submitted.
 2. Work on functionality and design of the menu fragment.
 3. Start merging team member classes and create navigation from menu.
 
