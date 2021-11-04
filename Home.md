@@ -218,12 +218,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***Drew Croteau:***
-
+Implemented register view and functionality. Attempted to allow users to pick a display name at registration but was unsuccessful . . . UserProfileChangeRequest seems to be the issue?
 
 #### Todo list:
-1. 
-2.
-3.
+1. Resolve display name issue.
+2. Work on functionality and design of the menu fragment.
+3. Start merging team member classes and create navigation from menu.
 
 ---
 
