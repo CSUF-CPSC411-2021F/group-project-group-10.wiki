@@ -188,12 +188,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***Charles Chung:***
-
+Added OnClickListener so the recipe page one can click on the each of the reviews in detail. Still in the error stages but will be fully implemented in next check in 
 
 #### Todo list:
-1. 
-2.
-3.
+1. Fix all the remaining errors
+2. Explore Finishing LiveData stuff
+3. Try to put together all of our code together to test the whole app
 
 ---
 
