@@ -254,11 +254,11 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***Richard Cruz:***
-
+Finished converting my old recycler view to be one used with a database using room, livedata and diffutil. Using fragment navigation as my recycler view items used onClicklisteners to display the full recipe item information when selected.
 #### Todo list:
-1. 
-2.  
-3.  
+1. Implement edit feature for the recipe
+2. Implement a way to upload a selected recipe to be shared with the users of our app (through the firebase)
+3. Finish up the design of my fragments and merge with the rest of my team
 
 ---
 
