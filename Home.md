@@ -273,18 +273,19 @@ Worked on advance recyclerView to navigate from an item to another fragment (Sti
 ---
 
 #### ***Drew Croteau:***
-
+Developed the menu fragment (not completely finished with the view), added user logout functionality on the menu to backward nav to the login frag. Set ImageViews in the menu for onClick potential to start navigating to team member functions. Everything's in place, just need to start merging and polishing.
 
 #### Todo list:
-1. 
-2.  
-3.  
+1. Merge team member classes and navigate from the menu.
+2. Develop a user profile page with basic information stored and retrieved from Firebase.
+3. Potentially implement Firestore functionality for storage of user recipe creation, grocery list, and ratings data.
+4. Polish UI -- Implement animated background (for fun).
 
 ---
 
 ## Snips, Screenshots, and video links of Progress for Check-in 5
 
-Menu demo: 
-https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
+Menu:  
+
 
 --- 
