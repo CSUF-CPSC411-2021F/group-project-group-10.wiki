@@ -245,11 +245,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***Charles Chung:***
+Finished implementing the advance recycler view. I have create a live data class to potentially make it easier to refresh the recycler view list. But so far it is still on paper.
 
 #### Todo list:
-1. 
-2.  
-3.  
+1. Implement add a comment feature and connect it to the recycler view
+2. See if we can associate a firebase account to the users respective reviews. 
+3.  Merge team code to start forming the app.
 
 ---
 
