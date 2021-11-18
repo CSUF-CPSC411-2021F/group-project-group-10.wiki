@@ -286,6 +286,6 @@ Developed the menu fragment (not completely finished with the view), added user 
 ## Snips, Screenshots, and video links of Progress for Check-in 5
 
 Menu:  
-
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/menu_rough.PNG]]
 
 --- 
