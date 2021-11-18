@@ -239,3 +239,51 @@ Registration demo:
 https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
 
 --- 
+
+### Check-in 5
+
+---
+
+#### ***Charles Chung:***
+
+#### Todo list:
+1. 
+2.  
+3.  
+
+---
+
+#### ***Richard Cruz:***
+
+#### Todo list:
+1. 
+2.  
+3.  
+
+---
+
+#### ***James Pham:***
+
+#### Todo list:
+1. 
+2.  
+3.  
+
+---
+
+#### ***Drew Croteau:***
+
+
+#### Todo list:
+1. 
+2.  
+3.  
+
+---
+
+## Snips, Screenshots, and video links of Progress for Check-in 4
+
+Menu demo: 
+https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
+
+--- 
