@@ -263,11 +263,12 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 ---
 
 #### ***James Pham:***
+Worked on advance recyclerView to navigate from an item to another fragment (Still not complete). Remove now changes numbering on list. 
 
 #### Todo list:
-1. 
-2.  
-3.  
+1. Figure out how to navigate an item made from Recycler View into the Ingredient Fragment.
+2. Merge into team members classes.
+3. Navigate teammates recipe class into grocery list 
 
 ---
 
