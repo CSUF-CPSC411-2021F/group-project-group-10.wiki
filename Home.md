@@ -281,7 +281,7 @@ https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRES
 
 ---
 
-## Snips, Screenshots, and video links of Progress for Check-in 4
+## Snips, Screenshots, and video links of Progress for Check-in 5
 
 Menu demo: 
 https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/PROGRESS.md
