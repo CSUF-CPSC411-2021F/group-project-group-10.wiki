@@ -308,6 +308,7 @@ Menu:
 ---
 
 #### ***Drew Croteau:***
+Implemented AI component utilizing Local Search (Collaboration with CPSC 481). Recipe bot generates a recipe based off user input (desired ingredients 0-3) through parsing an internal MutableList full of Strings (recipes). 
 
 ---
 
