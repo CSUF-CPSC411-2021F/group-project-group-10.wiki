@@ -314,5 +314,7 @@ Implemented AI component utilizing Local Search (Collaboration with CPSC 481). R
 ---
 
 ## Snips, Screenshots, and video links of Progress for Final Documentation
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/GroceryListInfo.png]]
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/GroceryListFinalUpdate.png]]
 
 --- 
