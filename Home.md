@@ -305,7 +305,7 @@ Implemented recipe creation feature for our cookmunity app. The main fragment ha
 ---
 
 #### ***James Pham:***
-
+Created a UI for the user's grocery list and information on each food item. Working remove and save button to customize the information they have stored into the database. 
 ---
 
 #### ***Drew Croteau:***
