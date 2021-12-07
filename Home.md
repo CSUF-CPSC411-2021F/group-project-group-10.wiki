@@ -305,7 +305,7 @@ Implemented recipe creation feature for our cookmunity app. The main fragment ha
 ---
 
 #### ***James Pham:***
-Created a UI for the user's grocery list and information on each food item. Working remove and save button to customize the information they have stored into the database. 
+Created the UI for the user's grocery list and information.  Each ingredient has a remove button to delete it if unnecessary. Additionally, each ingredient can be clicked and takes the User to the information window where they can customize the details of the ingredient. In the information window users may save their new updated info into the database.
 ---
 
 #### ***Drew Croteau:***
