@@ -290,3 +290,27 @@ Menu:
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/menu_rough.PNG]]
 
 --- 
+
+### Final Documentation 
+
+---
+
+#### ***Charles Chung:***
+
+---
+
+#### ***Richard Cruz:***
+
+---
+
+#### ***James Pham:***
+
+---
+
+#### ***Drew Croteau:***
+
+---
+
+## Snips, Screenshots, and video links of Progress for Final Documentation
+
+--- 
