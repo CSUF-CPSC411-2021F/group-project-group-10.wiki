@@ -300,6 +300,7 @@ Menu:
 ---
 
 #### ***Richard Cruz:***
+Implemented recipe creation feature for our cookmunity app. The main fragment has a recycler view that shows all of the created recipes for the user, at the bottom of the screen there are two buttons, one that will delete all recipes in the list and the one create a new blank recipe that will be added to the recycler view. Each recipe in the recycler view also have trash icon that the user may select to delete that recipe. The user may then edit a recipe by clicking a recipe in the recycler view, navigating to a new fragment. The other screen will show the info of the selected recipe which is name, ingredients and instructions. This information is all editable needing to press the save button at the bottom of the screen before returning to the previous screen. The saved changes will update the recycler view in the previous screen. 
 
 ---
 
