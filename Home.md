@@ -303,6 +303,7 @@ Menu:
 
 #### ***Charles Chung:***
 Was originally gonna try to implement ratings and comments section. But we found that a little bit too difficult to do after seeing the amount of communication it was going to take. Therefore, I decided to implement a Store Locator instead. The Store Locator takes your current location and provides a list of markets that are nearby via a Google Maps intent.
+
 ---
 
 #### ***Richard Cruz:***
@@ -312,6 +313,7 @@ Implemented recipe creation feature for our cookmunity app. The main fragment ha
 
 #### ***James Pham:***
 Created the UI for the user's grocery list and information.  Each ingredient has a remove button to delete it if unnecessary. Additionally, each ingredient can be clicked and takes the User to the information window where they can customize the details of the ingredient. In the information window users may save their new updated info into the database.
+
 ---
 
 #### ***Drew Croteau:***
