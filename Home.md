@@ -326,5 +326,7 @@ Implemented AI component utilizing Local Search (Collaboration with CPSC 481). R
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/menu.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/profile.PNG]]
 [[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/recipebot.PNG]]
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/Grocery.PNG]]
+[[https://github.com/CSUF-CPSC411-2021F/group-project-group-10/blob/master/Progress_Screenshots/item.PNG]]
 
 --- 
