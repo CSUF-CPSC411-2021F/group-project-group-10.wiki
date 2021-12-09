@@ -10,6 +10,8 @@ Authors:
 ### Summary
 This application provides a concise means of finding, learning, and contributing cooking recipes. Utilizing community driven creations or portals to other websites, users will have access to a plethora of knowledge that they themselves will self-regulate through popularity ratings.
 
+Revision: As of the end of course 411, the community driven portion wasn't implemented. It remains a grocery support application with the ability to store recipes, grocery items, and pull recipes from an internal database using rudimentary AI principles.  
+
 ### Platforms
 The application will be able to run on the majority of Android products. That being said, however, additional platforms might be taken into consideration in the future.
 
