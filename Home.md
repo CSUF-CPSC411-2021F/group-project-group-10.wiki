@@ -309,7 +309,7 @@ Created the UI for the user's grocery list and information.  Each ingredient has
 ---
 
 #### ***Drew Croteau:***
-Implemented AI component utilizing Local Search (Collaboration with CPSC 481). Recipe bot generates a recipe based off user input (desired ingredients 0-3) through parsing an internal MutableList full of Strings (recipes). 
+Implemented AI component utilizing Local Search (Collaboration with CPSC 481). Recipe bot generates a recipe based off user input (desired ingredients 0-3) through parsing an internal MutableList full of Strings (recipes). Setup the backend Firebase for user login and registration, the fragments and views corresponding to each. Developed the menu fragment and the profile fragment.
 
 ---
 
