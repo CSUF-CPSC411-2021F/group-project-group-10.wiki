@@ -302,7 +302,7 @@ Menu:
 ---
 
 #### ***Charles Chung:***
-
+Was originally gonna try to implement ratings and comments section. But we found that a little bit too difficult to do after seeing the amount of communication it was going to take. Therefore, I decided to implement a Store Locator instead. The Store Locator takes your current location and provides a list of markets that are nearby via a Google Maps intent.
 ---
 
 #### ***Richard Cruz:***
